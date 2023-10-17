@@ -5,5 +5,7 @@ There seems to be several parsing technologes in Rust:
 - [chumsky](https://docs.rs/chumsky/latest/chumsky/), seems to put emphasis on error reporting. I didn't find SPARQL or Turtle parsers in Chumsky.
 - [antlr4rust](https://github.com/rrevenantt/antlr4rust) would be great to leverage my previous ANTLR parser in shex-s, but the project seems not to be active.
 
+I recently found the [parse-rosetta repo](https://github.com/rosetta-rs/parse-rosetta-rs) that compares different parsers in Rust. 
+
 Given all those possibilities...I am considering using nom by now.
 
