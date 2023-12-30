@@ -16,8 +16,8 @@ The dependency order at this moment is:
 1. `rbe_testsuite`
 1. `srdf_graph`
 1. `srdf_sparql`
-1. `shapemap`
 1. `shex_ast`
+1. `shapemap`
 1. `shex_compact`
 1. `shex_validation`
 1. `shex_testsuite`
