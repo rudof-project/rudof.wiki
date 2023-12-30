@@ -23,10 +23,12 @@ The dependency order at this moment is:
 1. `shex_testsuite`
 1. `shex-cli`
 
-NOTE: I think it should be possible to update all versions at once with:
+To increment all the versions of the crates, it is possible to use:
 
 ```
-cargo workspaces publish
+cargo ws version
 ```
+
+But it requires to have [cargo-workspaces](https://crates.io/crates/cargo-workspaces) installed.
 
 
