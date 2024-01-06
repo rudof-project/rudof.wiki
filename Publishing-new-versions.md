@@ -21,12 +21,12 @@ The dependency order at this moment is:
 1. `shex_testsuite`
 1. `shex-cli`
 
-To increment all the versions of the crates, it is possible to use:
+To increment all the versions of the crates at once, it is possible to use:
 
 ```
 cargo ws version
 ```
 
-But it requires to have [cargo-workspaces](https://crates.io/crates/cargo-workspaces) installed.
+But it requires to have [cargo-workspaces](https://crates.io/crates/cargo-workspaces) installed which is currently failing in my WSL.
 
 All this depends on [issue 1169](https://github.com/rust-lang/cargo/issues/1169) from Cargo project
