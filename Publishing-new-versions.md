@@ -19,7 +19,8 @@ The dependency order at this moment is:
 1. `shex_compact`
 1. `shex_validation`
 1. `shex_testsuite`
-1. `shex-cli`
+1. `shacl_ast`
+1. `sx-cli`
 
 To increment all the versions of the crates at once, it is possible to use:
 
