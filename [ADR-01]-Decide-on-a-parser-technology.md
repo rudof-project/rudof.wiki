@@ -4,6 +4,7 @@ There seems to be several parsing technologes in Rust:
 - [pest](https://pest.rs/) which looks nice. I didn't find SPARQL/Turtle parsers written in pest.
 - [chumsky](https://docs.rs/chumsky/latest/chumsky/), seems to put emphasis on error reporting. I didn't find SPARQL or Turtle parsers in Chumsky.
 - [antlr4rust](https://github.com/rrevenantt/antlr4rust) would be great to leverage my previous ANTLR parser in shex-s, but the project seems not to be active.
+- [combine](https://github.com/Marwes/combine) seems to be one of the first Rust parser combinators. It defines a trait and some macros to handle cyclic recursive parsers.
 
 I recently found the [parse-rosetta repo](https://github.com/rosetta-rs/parse-rosetta-rs) that compares different parsers in Rust. 
 
