@@ -29,4 +29,4 @@ cargo ws version
 
 But it requires to have [cargo-workspaces](https://crates.io/crates/cargo-workspaces) installed.
 
-
+All this depends on [issue 1169](https://github.com/rust-lang/cargo/issues/1169) from Cargo project
