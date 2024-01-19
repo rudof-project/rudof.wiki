@@ -22,7 +22,17 @@ The dependency order at this moment is:
 1. `shacl_ast`
 1. `sx-cli`
 
-To increment all the versions of the crates at once, it is possible to use:
+After publishing each crate, add a tag for the release using:
+
+```
+git tag -a v0.1.0 -m "v0.1.0"
+git push origin v0.1.0 
+```
+
+And finally create the release from github interface.
+
+### Note 
+To increment all the versions of the crates at once, it should be possible to use:
 
 ```
 cargo ws version
