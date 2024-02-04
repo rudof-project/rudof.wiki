@@ -12,6 +12,12 @@ Run the benchmarks:
 cargo bench
 ```
 
+And the HTML report will be available at: 
+
+```
+../target/criterion/[NAME OF BENCHMARK]/report/index.html
+```
+
 # Profiling to generate framegraphs
 
 ```
