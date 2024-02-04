@@ -29,3 +29,8 @@ And the flamegraph is located at:
 ```
 ../target/criterion/shex\ parse/profile/flamegraph.svg
 ```
+
+# More information about benchmarks and profilers in Rust
+- [Blog post: My pick on Rust Performance optimization tools](https://www.worthe-it.co.za/blog/2021-06-19-rust-performance-optimization-tools.html)
+- [Section about profiling in the Rust performance book](https://nnethercote.github.io/perf-book/profiling.html)
+- [Flamegraphs](https://www.brendangregg.com/flamegraphs.html)
