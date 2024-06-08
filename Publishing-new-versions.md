@@ -20,6 +20,7 @@ The dependency order at this moment is:
 1. `shex_validation`
 1. `shex_testsuite`
 1. `shacl_ast`
+1. `dctap`
 1. `sx-cli`
 
 After publishing each crate, add a tag for the release using:
