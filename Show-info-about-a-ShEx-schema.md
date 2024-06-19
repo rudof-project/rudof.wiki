@@ -5,13 +5,13 @@
 Read a ShEx schema in compact syntax and show its JSON representation:
 
 ```
-sx schema -s examples/user.shex
+rdfsx schema -s examples/user.shex
 ```
 
 ## General command help
 
 ```sh
-$ sx schema --help
+$ rdfsx schema --help
 Usage: sx schema [OPTIONS] --schema <Schema file name>
 Options:
   -s, --schema <Schema file name>
