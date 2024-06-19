@@ -3,5 +3,5 @@
 Example: 
 
 ```
-sx shacl -s examples/simple_shacl.ttl 
+rdfsx shacl -s examples/simple_shacl.ttl 
 ```
