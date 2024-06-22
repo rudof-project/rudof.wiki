@@ -1,4 +1,4 @@
-## Command line usage (Simple use cases)
+## Usage 
 - [(ShEx) Show info about a schema](https://github.com/weso/shapes-rs/wiki/Show-info-about-a-ShEx-schema)
 - [(ShEx) Validate a specific node with a shape](https://github.com/weso/shapes-rs/wiki/Validate-a-specific-node-with-a-shape-in-ShEx)
 - [(SHACL) Show info about a SHACL schema](https://github.com/weso/shapes-rs/wiki/(SHACL)-Show-information-about-a-SHACL-shapes-graph)
@@ -12,6 +12,6 @@
 - [Show logs](https://github.com/weso/shapes-rs/wiki/Show-logs)
 
 
-## Architectural decision records
+## ADRs
 - [ADR 01](https://github.com/weso/shex-rs/wiki/%5BADR-01%5D-Decide-on-a-parser-technology): Parser technology
 - [ADR 02](https://github.com/weso/shapes-rs/wiki/%5BADR-02%5D-Name-of-binary): Name of binary package
