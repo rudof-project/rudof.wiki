@@ -3,7 +3,7 @@
 - [(ShEx) Validate a specific node with a shape](https://github.com/weso/shapes-rs/wiki/Validate-a-specific-node-with-a-shape-in-ShEx)
 - [(SHACL) Show info about a SHACL schema](https://github.com/weso/shapes-rs/wiki/(SHACL)-Show-information-about-a-SHACL-shapes-graph)
 - [(SHACL) Read a SHACL Shapes graph and convert to some format](https://github.com/weso/shapes-rs/wiki/(SHACL)-Read-a-SHACL-shapes-graph-and-convert-it-to-some-format)
-- [(ShEx → SPARQL) Conver a simple ShEx schema to SPARQL](https://github.com/weso/shapes-rs/wiki/(ShEx-%E2%86%92-SPARQL)-Conver-a-simple-ShEx-schema-to-SPARQL)
+- [(ShEx → SPARQL) Convert a simple ShEx schema to SPARQL](https://github.com/weso/shapes-rs/wiki/(ShEx-%E2%86%92-SPARQL)-Conver-a-simple-ShEx-schema-to-SPARQL)
 
 ## Howto guides
 - [Compiling the project and generating binaries](https://github.com/weso/shapes-rs/wiki/Compiling-the-project)
