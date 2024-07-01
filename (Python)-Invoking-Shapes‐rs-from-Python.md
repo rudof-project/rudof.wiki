@@ -1,6 +1,6 @@
 # (Python) Invoking Shapes-rs from Python
 
-`pip install shapes-rs`
+`pip install pyshapes`
 
 ```python
 from pyshapes import parse
