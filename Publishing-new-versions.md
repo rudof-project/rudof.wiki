@@ -1,4 +1,13 @@
-At this moment (until I know how to automate it) the process to publish a new version is manual. It requires two steps:
+## Automatic way 
+
+- First time: install [cargo workspaces](https://crates.io/crates/cargo-workspaces) so you can use `cargo ws` command.
+- Each time: 
+  - Run `cargo ws version` to change to a new version. It will update the `Cargo.toml` file in each workspace and push the tag to github. [See this help](https://crates.io/crates/cargo-workspaces#version) for more information.
+  - Run `cargo publish --publish-as-is` to publish the changed workspaces in crates.io. [See this help](https://crates.io/crates/cargo-workspaces#publish). I think I could skip the previous command and try to do all of this in one step...but when it fails, it is difficult to keep track of what failed and I had to publish manually.
+
+## Manual way 
+
+At this moment (until I know how to automate it) the process to publish a new version is a bit manual. It requires two steps:
 
 - Update the versions in `cargo.toml` of the different crates.
 - Publish each crate individually taking care of the dependency order. The command to publish a crate is:
