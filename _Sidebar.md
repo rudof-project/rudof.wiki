@@ -1,5 +1,6 @@
 ## Usage 
 - [(RDF) Information about a node in RDF file](https://github.com/weso/shapes-rs/wiki/(RDF)-Show-information-about-a-Node-in-an-RDF-file)
+- [(RDF/SPARQL) Information about a node in Wikidata](https://github.com/weso/shapes-rs/wiki/(RDF-SPARQL)-Information-about-a-node-in-Wikidata)
 - [(ShEx) Show info about a schema](https://github.com/weso/shapes-rs/wiki/Show-info-about-a-ShEx-schema)
 - [(ShEx) Validate a specific node with a shape](https://github.com/weso/shapes-rs/wiki/Validate-a-specific-node-with-a-shape-in-ShEx)
 - [(SHACL) Show info about a SHACL schema](https://github.com/weso/shapes-rs/wiki/(SHACL)-Show-information-about-a-SHACL-shapes-graph)
