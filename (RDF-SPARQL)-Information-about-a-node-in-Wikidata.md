@@ -1,4 +1,4 @@
-# (RDF(SPARQL) Information about a node in Wikidata
+# (RDF/SPARQL) Information about a node in Wikidata
 
 It is possible to obtain information about RDF nodes that are accessible through a SPARQL endpoint. 
 
