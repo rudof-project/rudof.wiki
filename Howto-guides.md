@@ -1,6 +1,7 @@
 # Usage and Howto guides
 
 ## Command line usage (Simple use cases)
+- [(RDF) Information about a node in Turtle file](https://github.com/weso/shapes-rs/wiki/(RDF)-Show-information-about-a-Node-in-an-RDF-file)
 - [(ShEx) Show info about a schema](https://github.com/weso/shapes-rs/wiki/Show-info-about-a-ShEx-schema)
 - [(ShEx) Validate a specific node with a shape](https://github.com/weso/shapes-rs/wiki/Validate-a-specific-node-with-a-shape-in-ShEx)
 - [(SHACL) Show info about a SHACL schema](https://github.com/weso/shapes-rs/wiki/(SHACL)-Show-information-about-a-SHACL-shapes-graph)
