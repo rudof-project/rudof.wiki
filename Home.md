@@ -6,3 +6,4 @@ Welcome to the shex-rs wiki!
 ## Architectural decision records
 - [ADR 01](https://github.com/weso/shex-rs/wiki/%5BADR-01%5D-Decide-on-a-parser-technology): Parser technology
 - [ADR 02](https://github.com/weso/shapes-rs/wiki/%5BADR-02%5D-Name-of-binary): Name of binary package
+- [ADR 03](https://github.com/weso/shapes-rs/wiki/%5BADR-03%5D-HTML-generation-approach): HTML generation approach
