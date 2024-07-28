@@ -10,6 +10,8 @@
 - [(Python) Invoking Shapes-rs from Python](https://github.com/weso/shapes-rs/wiki/(Python)-Invoking-Shapes%E2%80%90rs-from-Python)
 - [(ShEx → SPARQL) Convert a simple ShEx schema to SPARQL](https://github.com/weso/shapes-rs/wiki/(ShEx-%E2%86%92-SPARQL)-Conver-a-simple-ShEx-schema-to-SPARQL)
 - [(DCTap → ShEx) Convert a CSV file in DCTap to a ShEx schema](https://github.com/weso/shapes-rs/wiki/(DCTap-%E2%86%92-ShEx)-Convert-a-CSV-file-in-DCTap-to-a-ShEx-schema)
+- [(DCTap → SVG/PNG/...) Convert a CSV file in DCTap to a UML-like visualization in SVG, PNG, ...](https://github.com/weso/shapes-rs/wiki/(DCTap-%E2%86%92-SVG-PNG)-Convert-a-CSV-file-in-DCTap-to-an-UML%E2%80%90like-visualization-in-SVG-PNG-...)
+
 
 ## Howto guides
 - [Compiling the project and generating binaries](https://github.com/weso/shapes-rs/wiki/Compiling-the-project)
