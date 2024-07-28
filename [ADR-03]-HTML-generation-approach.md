@@ -18,5 +18,7 @@ We already have some running prototype in [shapes converter](https://github.com/
 
 ## Decision 
 
-By now, we are using our own approach because we wanted a quick and basic solution, but we may reconsider it in the future.
+We opted for [minininja](https://docs.rs/minijinja/latest/minijinja/index.html) because it seems to allow dynamic template loading so a user can change the default templates and the [templates](https://github.com/weso/shapes-rs/tree/master/shapes_converter/default_templates) can be familiar for people using [jinja2](https://jinja.palletsprojects.com/) templates.
+
+
 
