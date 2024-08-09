@@ -10,10 +10,16 @@ At this moment, the command line tool can also be used to do some tasks related 
 
 So the scope of the project is to be a useful tool for people interested in RDF data (which can be obtained from files as well as from SPARQL endpoints), RDF data models, which can be represented as ShEx, SHACL, DCTap, etc. and tasks related with them, like: obtaining information, validating and converting between different data, data formats and data models.
 
-At this moment, that's the main scope of the project. There are some topics which are related with this project and we could consider in the future but they are currently out of scope like:
+At this moment, that's the main scope of the project. 
+
+### Out of scope 
+
+There are some topics which are related with this project and they are currently out of scope like:
 - Different types of data, like XML or JSON
 - Other types of schemas like XML Schema or JSON Schema
-- OWL reasoning
-- RDF Triple stores ([Oxigraph](https://github.com/oxigraph/oxigraph) already gives support for that in Rust)
+- Ontologies and OWL reasoning
+- Rules and inference
+- RDF triple stores ([Oxigraph](https://github.com/oxigraph/oxigraph) already gives support for that in Rust)
 - ???
 
+In the future, we may reconsider this decision and include support for some of those topics, for example, it would be nice to combine validation and inference, either performing inference on the RDF data before validation, after validation or during the validation.
