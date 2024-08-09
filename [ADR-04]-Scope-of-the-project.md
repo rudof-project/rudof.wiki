@@ -8,9 +8,14 @@ Recently, there was a need to support DCTAP and we included support for DCTAP al
 
 At this moment, the command line tool can also be used to do some tasks related with RDF like obtaining information about RDF data, SPARQL endpoints and the neighbourhood of nodes in RDF data and SPARQL endpoints, and we are considering to add another option to query data from SPARQL endpoints, which can be useful when defining SHACL shapes and for RDF data processing in general.
 
-So the scope of the project is to be a useful tool for people interested in RDF data (which can be obtained from files as well as from SPARQL endpoints), RDF data models, which can be represented as ShEx, SHACL, DCTap, etc. and tasks related with them, like: obtaining information, validating and converting between different data, data formats and data models.
-
-At this moment, that's the main scope of the project. 
+So the scope of the project is to be a useful tool for people interested in:
+- RDF data (which can be obtained from files as well as from SPARQL endpoints)
+- RDF data models, shapes or schemas, which can be represented as ShEx, SHACL, DCTap, etc. 
+- Tasks related with the previous two like: 
+  - Obtaining information about RDF data
+  - Validating RDF data
+  - Validating RDF data models
+  - Converting between different data, data formats and data models.
 
 ### Out of scope 
 
