@@ -1,4 +1,4 @@
-# Usage and Howto guides
+# Usage and How-to guides
 
 ## Command line usage (Simple use cases)
 - [(RDF) Information about a node in Turtle file](https://github.com/weso/shapes-rs/wiki/(RDF)-Show-information-about-a-Node-in-an-RDF-file)
