@@ -15,8 +15,7 @@
 - [(DCTap → ShEx) Convert a CSV file in DCTap to a ShEx schema](https://github.com/weso/shapes-rs/wiki/(DCTap-%E2%86%92-ShEx)-Convert-a-CSV-file-in-DCTap-to-a-ShEx-schema)
 - [(DCTap → SVG/PNG/...) Convert a CSV file in DCTap to a UML-like visualization in SVG, PNG, ...](https://github.com/weso/shapes-rs/wiki/(DCTap-%E2%86%92-SVG-PNG)-Convert-a-CSV-file-in-DCTap-to-an-UML%E2%80%90like-visualization-in-SVG-PNG-...)
 
-
-## Howto guides
+## How-to guides
 - [Compiling the project and generating binaries](https://github.com/weso/shapes-rs/wiki/Compiling-the-project)
 - [Running benchmarks and profiling](https://github.com/weso/shapes-rs/wiki/Run-the-benchmarks)
 - [Publish new versions](https://github.com/weso/shapes-rs/wiki/Publishing-new-versions)
