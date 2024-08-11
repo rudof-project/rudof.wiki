@@ -7,6 +7,7 @@
 - [(ShEx) Validate a specific node with a shape](https://github.com/weso/shapes-rs/wiki/Validate-a-specific-node-with-a-shape-in-ShEx)
 - [(SHACL) Show info about a SHACL schema](https://github.com/weso/shapes-rs/wiki/(SHACL)-Show-information-about-a-SHACL-shapes-graph)
 - [(SHACL) Read a SHACL Shapes graph and convert to some format](https://github.com/weso/shapes-rs/wiki/(SHACL)-Read-a-SHACL-shapes-graph-and-convert-it-to-some-format)
+- [(SHACL) Validating RDF data using SHACL](https://github.com/weso/shapes-rs/wiki/(SHACL)-Validating-RDF-data-using-SHACL)
 - [(Python) Invoking Shapes-rs from Python](https://github.com/weso/shapes-rs/wiki/(Python)-Invoking-Shapes%E2%80%90rs-from-Python)
 - [(ShEx → SVG/PNG/...) Convert a ShEx schema to an UML-like visualization in SVG, PNG, ...](https://github.com/weso/shapes-rs/wiki/(ShEx-%E2%86%92-SVG,-PNG,...)-Convert-a-simple-ShEx-schema-to-a-UML-like-visualization-in-SVG,-PNG,-...)
 - [(ShEx → HTML) Convert ShEx schemas to HTML views](https://github.com/weso/shapes-rs/wiki/(ShEx-%E2%86%92-HTML)-Convert-a-ShEx-schema-to-an-HTML-representation)
