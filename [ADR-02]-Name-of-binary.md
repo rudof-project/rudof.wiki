@@ -19,12 +19,12 @@ At this moment, some of future plans are the following:
 ## Alternatives considered:
 - `sx`: was the first name that we chose. Pros: it was short (2 letters!), Cons: it was already taken in Linux and the name was a bot too general.
 - `shx`: I liked that one because it is quite shorte one it was not taken. The `sh` could remind `shape` and the `x` could remind tool or conversion. Cons: it was also a bit too general.
-- `rdfsx`: Pros: it reminds `rdf` and the `s` also reminds _shape_ or _schema_ and the `x` reminds _tool_ or _converter_. Cons: It is probably not very easy to remember?
+- `rudox`: Pros: it reminds `rdf` and the `s` also reminds _shape_ or _schema_ and the `x` reminds _tool_ or _converter_. Cons: It is probably not very easy to remember?
 - `rdfshape`: I also like this one because it is probably easy to remember and it also reminds the web page: https://rdfshape.weso.es/ and in the future we are planning to move most of the code under that web project to depend on the Rust code. However, the github repo rdfshape is currently home of the code of the web page and it is possible that someone gets confused.
 - `rdfshapes`: Maybe it is too verbose with the extra (s) at the end.
 
 ## Decision
 
-We opted for `rdfsx` but we may want to review it once the code for the web tool `rdfshape` is based more on this library. 
+We opted for `rudox` but we may want to review it once the code for the web tool `rdfshape` is based more on this library. 
 
 We are already supervising a final year project implementing a [rdfshape version based on WebAssembly](https://github.com/uo271080/TFG_UO271080/) which is already deployed [here](https://uo271080.github.io/TFG_UO271080/). 

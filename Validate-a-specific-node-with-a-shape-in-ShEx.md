@@ -3,5 +3,5 @@
 ## Example:
 
 ```
-rdfsx validate --data examples/user.ttl --schema examples/user.shex --node :a --shape-label :User
+rudox validate --data examples/user.ttl --schema examples/user.shex --node :a --shape-label :User
 ```

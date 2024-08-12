@@ -20,7 +20,7 @@ prefix xsd: <http://www.w3.org/2001/XMLSchema#>
 If we want to obtain information about the node `:a`, we can run the following command:
 
 ```sh
-rdfsx node -d examples/simple.ttl -n :a
+rudox node -d examples/simple.ttl -n :a
 ```
 
 And the result will be: 

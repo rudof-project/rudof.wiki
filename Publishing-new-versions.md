@@ -30,7 +30,7 @@ The dependency order at this moment is:
 1. `shex_testsuite`
 1. `shacl_ast`
 1. `dctap`
-1. `rdfsx-cli`
+1. `rudox-cli`
 
 After publishing each crate, add a tag for the release using:
 

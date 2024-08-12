@@ -5,13 +5,13 @@ It is possible to convert a DCTap file in CSV to ShEx.
 For example, the `user.csv` file in [`examples/user.csv`](https://github.com/weso/shapes-rs/blob/master/examples/user.csv) can be converted to a ShEx schema running:
 
 ```sh
-rdfsx convert -m dctap -s examples/user.csv -f csv -x shex
+rudox convert -m dctap -s examples/user.csv -f csv -x shex
 ```
 
 The converter contains a parameter that can be used to add configuration information. For example, instead of the basic prefix map, we can define a custom prefix map declarations as follows. 
 
 ```sh
-rdfsx convert -s examples/dctap/book.csv -m dctap -x shex -f csv -c examples/dctap/book_converter_config.yml
+rudox convert -s examples/dctap/book.csv -m dctap -x shex -f csv -c examples/dctap/book_converter_config.yml
 ```
 
 Where the contents of `book_converter_config.yml` are:

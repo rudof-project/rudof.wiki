@@ -1,14 +1,14 @@
 # (DCTap → SVG/PNG) Convert a CSV file in DCTap to an UML-like visualization in SVG
 
 ```sh
-$ rdfsx convert -s examples/simple.csv -m dctap -x uml -f csv -r svg -o target/simple.svg
+$ rudox convert -s examples/simple.csv -m dctap -x uml -f csv -r svg -o target/simple.svg
 ... generates an SVG file in target/simple.svg
 ```
 
 To generate PNG, replace `svg` by `png`.
 
 ```sh
-$ rdfsx convert -s examples/simple.csv -m dctap -x uml -f csv -r png -o target/simple.png
+$ rudox convert -s examples/simple.csv -m dctap -x uml -f csv -r png -o target/simple.png
 ... generates an PNG file in target/simple.png
 ```
 

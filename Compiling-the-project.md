@@ -17,7 +17,7 @@ apt install llvm-dev libclang-dev clang
 # Run from compiled binaries (optimized binaries)
 
 - Obtain binaries by: `cargo build -r`
-- Run from: `target/release/rdfsx`
+- Run from: `target/release/rudox`
 
 
 

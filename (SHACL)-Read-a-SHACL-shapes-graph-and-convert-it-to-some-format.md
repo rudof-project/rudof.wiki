@@ -3,5 +3,5 @@
 Example: Read a SHACL file in Turle and convert to RDF/XML
 
 ```
-rdfsx shacl -s examples/simple_shacl.ttl -r rdfxml
+rudox shacl -s examples/simple_shacl.ttl -r rdfxml
 ``` 

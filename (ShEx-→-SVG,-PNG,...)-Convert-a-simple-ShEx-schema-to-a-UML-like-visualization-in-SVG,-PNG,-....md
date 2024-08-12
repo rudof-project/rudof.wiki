@@ -1,14 +1,14 @@
 # (ShEx → SVG, PNG,...) Convert a simple ShEx schema to a UML like visualization in SVG, PNG, ...
 
 ```sh
-$ rdfsx convert -s examples/simple.shex -m shex -x uml -r svg -o target/simple.svg
+$ rudox convert -s examples/simple.shex -m shex -x uml -r svg -o target/simple.svg
 ... generates an SVG file in target/simple.svg
 ```
 
 To generate PNG, replace `svg` by `png`.
 
 ```sh
-$ rdfsx convert -s examples/simple.shex -m shex -x uml -r png -o target/simple.png
+$ rudox convert -s examples/simple.shex -m shex -x uml -r png -o target/simple.png
 ... generates an PNG file in target/simple.png
 ```
 
