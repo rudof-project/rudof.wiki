@@ -1,7 +1,7 @@
 Welcome to the shex-rs wiki!
 
 ## HowTo's
-- [How-to guides](https://github.com/weso/shapes-rs/wiki/Howto-guides)
+- [How-to guides](https://github.com/weso/shapes-rs/wiki/How%E2%80%90to-guides)
 
 ## Architectural decision records
 - [ADR 01 - 2024-01-06](https://github.com/weso/shex-rs/wiki/%5BADR-01%5D-Decide-on-a-parser-technology): Parser technology
