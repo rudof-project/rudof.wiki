@@ -22,7 +22,7 @@ In case we want to perform the SHACL validation, it's as easy as executing the `
 And can be executed by means of the following command:
 
 ```sh
-rudof shacl-validate --shapes examples/book.ttl --data examples/book_conformant.ttl
+rudof shacl-validate --data examples/book.ttl --shapes examples/book_conformant.ttl
 ```
 
 An example of a non-conforming data graph is the following:
@@ -51,5 +51,5 @@ _:x    a :User;                         #Fails as a :UserShape
 And can be executed by means of the following command:
 
 ```sh
-rudof shacl-validate --shapes examples/book.ttl --data examples/book_non-conformant.ttl
+rudof shacl-validate --data examples/book.ttl --shapes examples/book_non-conformant.ttl
 ```
