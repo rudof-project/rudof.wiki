@@ -3,6 +3,5 @@
 Convert DCTAP files in CSV to HTML pages
 
 ```sh
-rudox convert -m dctap -x html -s examples/simple.csv -f csv -t target/book
+rudof convert -m dctap -x html -s examples/simple.csv -f csv -t target/book
 ```
-

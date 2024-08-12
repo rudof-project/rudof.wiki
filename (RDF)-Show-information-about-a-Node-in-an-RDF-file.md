@@ -1,6 +1,6 @@
 # (RDF) Show information about a Node in an RDF file
 
-It is possible to obtain information about a node in an RDF graph. 
+It is possible to obtain information about a node in an RDF graph.
 
 Given the following file in `examples/user.shex`:
 
@@ -20,10 +20,10 @@ prefix xsd: <http://www.w3.org/2001/XMLSchema#>
 If we want to obtain information about the node `:a`, we can run the following command:
 
 ```sh
-rudox node -d examples/simple.ttl -n :a
+rudof node -d examples/simple.ttl -n :a
 ```
 
-And the result will be: 
+And the result will be:
 
 ```
 Information about node

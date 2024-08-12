@@ -1,21 +1,20 @@
 # (DCTap → SVG/PNG) Convert a CSV file in DCTap to an UML-like visualization in SVG
 
 ```sh
-$ rudox convert -s examples/simple.csv -m dctap -x uml -f csv -r svg -o target/simple.svg
+$ rudof convert -s examples/simple.csv -m dctap -x uml -f csv -r svg -o target/simple.svg
 ... generates an SVG file in target/simple.svg
 ```
 
 To generate PNG, replace `svg` by `png`.
 
 ```sh
-$ rudox convert -s examples/simple.csv -m dctap -x uml -f csv -r png -o target/simple.png
+$ rudof convert -s examples/simple.csv -m dctap -x uml -f csv -r png -o target/simple.png
 ... generates an PNG file in target/simple.png
 ```
 
-
 ## Prerequisites
 
-Generation of SVG or PNG images is based on [PlantUML](https://plantuml.com/) so you must download the [command line JAR file](https://plantuml.com/download). Once downloaded, set the environment variable PLANTML to point to that file. 
+Generation of SVG or PNG images is based on [PlantUML](https://plantuml.com/) so you must download the [command line JAR file](https://plantuml.com/download). Once downloaded, set the environment variable PLANTML to point to that file.
 
 PlantUML also requires java to be installed. You can check if you Java is already installed by running:
 

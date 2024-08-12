@@ -1,7 +1,7 @@
 # SHACL - Show information about a SHACL shapes graph
 
-Example: 
+Example:
 
 ```
-rudox shacl -s examples/simple_shacl.ttl 
+rudof shacl -s examples/simple_shacl.ttl 
 ```
