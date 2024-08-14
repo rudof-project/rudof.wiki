@@ -2,8 +2,6 @@
 
 We will make use of the [UserShape example in SHACL](https://book.validatingrdf.com/bookHtml011.html#ch050SHACLExample) from the [Validating RDF Data](https://book.validatingrdf.com/) book to demonstrate tha capabilities of the SHACL validator we propose.
 
-In case we want to perform the SHACL validation, it's as easy as executing the `shacl-validate` command provided a shapes and data graph.
-
 According to this, an RDF graph conforming to the example above is:
 
 ```turtle
@@ -23,13 +21,17 @@ According to this, an RDF graph conforming to the example above is:
        foaf:name             "Carol" .
 ```
 
-And can be run using the generic `validate` command:
+For SHACL validation, we can use the generic `validate` command and the specific `shacl-validate` command.
+
+## Using the generic `validate` command:
 
 ```sh
 rudof validate -M shacl -f turtle --schema examples/book.ttl examples/book_conformant.ttl
 ```
 
-There is one `shacl-validate` command which can also be used:
+## Using the specific `shacl-validate` command:
+
+There is one `shacl-validate` command which can also be used. The difference is that instead of `schema`, it uses `shapes` and it doesn't require to specify a `Mode`:
 
 ```sh
 rudof shacl-validate --shapes examples/book.ttl examples/book_conformant.ttl
