@@ -20,12 +20,12 @@ prefix xsd: <http://www.w3.org/2001/XMLSchema#>
 If we want to obtain information about the node `:a`, we can run the following command:
 
 ```sh
-rudof node -d examples/simple.ttl -n :a
+rudof node -n :a examples/simple.ttl 
 ```
 
 And the result will be:
 
-```
+```txt
 Information about node
 Outgoing arcs
 :a

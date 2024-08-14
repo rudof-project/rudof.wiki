@@ -8,7 +8,9 @@ For example, the `user.csv` file in [`examples/user.csv`](https://github.com/wes
 rudof convert -m dctap -s examples/user.csv -f csv -x shex
 ```
 
-The converter contains a parameter that can be used to add configuration information. For example, instead of the basic prefix map, we can define a custom prefix map declarations as follows.
+The converter contains a parameter that can be used to add configuration information.
+
+For example, instead of the basic prefix map, we can use custom prefix map declarations as follows.
 
 ```sh
 rudof convert -s examples/dctap/book.csv -m dctap -x shex -f csv -c examples/dctap/book_converter_config.yml

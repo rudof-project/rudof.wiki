@@ -1,8 +1,10 @@
 We will make use of the [UserShape example in SHACL](https://book.validatingrdf.com/bookHtml011.html#ch050SHACLExample) from the [Validating RDF Data](https://book.validatingrdf.com/) book to demonstrate tha capabilities of the SHACL validator we propose.
 
-In case we want to perform the SHACL validation, it's as easy as executing the `shacl-validate` command provided a shapes and data graph. According to this, an RDF graph conforming to the example above is:
+In case we want to perform the SHACL validation, it's as easy as executing the `shacl-validate` command provided a shapes and data graph.
 
-```Turtle
+According to this, an RDF graph conforming to the example above is:
+
+```turtle
 :alice a :User;                             #Passes as a :UserShape     
        schema:name           "Alice" ;
        schema:gender         schema:Female ;
@@ -19,10 +21,16 @@ In case we want to perform the SHACL validation, it's as easy as executing the `
        foaf:name             "Carol" .
 ```
 
-And can be executed by means of the following command:
+And can be run using the generic `validate` command:
 
 ```sh
-cargo run -- shacl-validate --shapes examples/book.ttl --data examples/book_conformant.ttl
+rudof validate -M shacl -f turtle --schema examples/book.ttl examples/book_conformant.ttl
+```
+
+There is one `shacl-validate` command which can also be used:
+
+```sh
+rudof shacl-validate --shapes examples/book.ttl examples/book_conformant.ttl
 ```
 
 An example of a non-conforming data graph is the following:
@@ -51,5 +59,5 @@ _:x    a :User;                         #Fails as a :UserShape
 And can be executed by means of the following command:
 
 ```sh
-cargo run -- shacl-validate --shapes examples/book.ttl --data examples/book_non-conformant.ttl
+rudof shacl-validate --shapes examples/book.ttl --data examples/book_non-conformant.ttl
 ```

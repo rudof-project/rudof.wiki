@@ -2,6 +2,6 @@
 
 Example:
 
-```
+```sh
 rudof shacl -s examples/simple_shacl.ttl 
 ```
