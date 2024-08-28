@@ -8,6 +8,7 @@
 - [(SHACL) Read a SHACL Shapes graph and convert to some format](https://github.com/weso/shapes-rs/wiki/(SHACL)-Read-a-SHACL-shapes-graph-and-convert-it-to-some-format)
 - [(SHACL) Validating RDF data using SHACL](https://github.com/weso/shapes-rs/wiki/(SHACL)-Validating-RDF-data-using-SHACL)
 - [(Python) Invoking Shapes-rs from Python](https://github.com/weso/shapes-rs/wiki/(Python)-Invoking-Shapes%E2%80%90rs-from-Python)
+- [(SHACL → ShEx) Convert SHACL shapes graph to ShEx schema](https://github.com/weso/shapes-rs/wiki/(SHACL-%E2%86%92-ShEx)-Convert-a-simple-SHACL-shapes-graph-to-ShEx)
 - [(ShEx → SVG/PNG/...) Convert a ShEx schema to an UML-like visualization in SVG, PNG, ...](https://github.com/weso/shapes-rs/wiki/(ShEx-%E2%86%92-SVG,-PNG,...)-Convert-a-simple-ShEx-schema-to-a-UML-like-visualization-in-SVG,-PNG,-...)
 - [(ShEx → HTML) Convert ShEx schemas to HTML views](https://github.com/weso/shapes-rs/wiki/(ShEx-%E2%86%92-HTML)-Convert-a-ShEx-schema-to-an-HTML-representation)
 - [(ShEx → SPARQL) Convert a simple ShEx schema to SPARQL](https://github.com/weso/shapes-rs/wiki/(ShEx-%E2%86%92-SPARQL)-Conver-a-simple-ShEx-schema-to-SPARQL)
