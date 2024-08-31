@@ -1,5 +1,9 @@
 Welcome to the shex-rs wiki!
 
+## FAQ
+
+- [FAQ](https://github.com/rudof-project/rudof/wiki/FAQ)
+
 ## HowTo's
 
 - [How-to guides](https://github.com/rudof-project/rudof/wiki/How%E2%80%90to-guides)
