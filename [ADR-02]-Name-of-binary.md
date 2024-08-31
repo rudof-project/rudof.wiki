@@ -2,7 +2,7 @@
 
 It is interesting to have a good name for the command line tool which can be published as a Debian package or as an executable in other systems.
 
-The first name we chose was `sx` but it was already [taken](https://github.com/weso/shapes-rs/issues/53).
+The first name we chose was `sx` but it was already [taken](https://github.com/rudof-project/rudof/issues/53).
 
 The reasons for `sx` were that the `s` could be seen as a _schema_ or _shape_  and the `x` as something generic that could be seen as a symbol for cross-conversion or something like that. the name was already taken and we have to choose a new one.
 

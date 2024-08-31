@@ -1,8 +1,8 @@
-# (Python) Invoking Shapes-rs from Python
+# (Python) Invoking rudof from Python
 
-`pip install shapes-rs`
+`pip install rudof`
 
 ```python
-from pyshapes import parse
+from rudof import shacl.parse
 parse("examples/simple_shacl.ttl", "simple_shacl.rdf")
 ```
