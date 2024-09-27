@@ -19,6 +19,9 @@
 - [(SHACL) Read a SHACL Shapes graph and convert to some format](https://github.com/rudof-project/rudof/wiki/(SHACL)-Read-a-SHACL-shapes-graph-and-convert-it-to-some-format)
 - [(SHACL) Validating RDF data using SHACL](https://github.com/rudof-project/rudof/wiki/(SHACL)-Validating-RDF-data-using-SHACL)
 
+### SPARQL
+- [(SPARQL) Running SPARQL queries](https://github.com/rudof-project/rudof/wiki/(SPARQL)-Querying-a-SPARQL-endpoint)
+
 ### Python bindings
 
 - [(Python) Invoking rudof from Python](https://github.com/rudof-project/rudof/wiki/(Python)-Invoking-Shapes%E2%80%90rs-from-Python)
