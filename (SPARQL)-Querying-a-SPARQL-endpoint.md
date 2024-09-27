@@ -1,6 +1,15 @@
-# (SPARQL) Querying a SPARQL endpoint
+# (SPARQL) Running SPARQL queries
 
-It is possible to run a SPARQL query that obtains its data from a SPARQL endpoint. For example, the following command: 
+The `query` command can be used to run SPARQL queries on RDF data.
+
+```sh
+rudof query -q examples/user.sparql examples/user.ttl
+?person    ?name   ?status        
+     :b    "Bob"  :Waiting
+     :a  "Alice"   :Active
+```
+
+It is also possible to run a SPARQL query that obtains its data from a SPARQL endpoint. For example, the following command: 
 
 ```sh
 $ rudof query -q examples/wikidata.sparql -e wikidata
