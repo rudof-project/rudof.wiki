@@ -8,6 +8,7 @@
 - [(SHACL) Show info about a SHACL schema](https://github.com/rudof-project/rudof/wiki/(SHACL)-Show-information-about-a-SHACL-shapes-graph)
 - [(SHACL) Read a SHACL Shapes graph and convert to some format](https://github.com/rudof-project/rudof/wiki/(SHACL)-Read-a-SHACL-shapes-graph-and-convert-it-to-some-format)
 - [(SHACL) Validating RDF data using SHACL](https://github.com/rudof-project/rudof/wiki/(SHACL)-Validating-RDF-data-using-SHACL)
+- [(SPARQL) Running SPARQL queries](https://github.com/rudof-project/rudof/wiki/(SPARQL)-Querying-a-SPARQL-endpoint)
 - [(Python) Invoking this library from Python](https://github.com/rudof-project/rudof/wiki/(Python)-Invoking-Shapes%E2%80%90rs-from-Python)
 - [(SHACL → ShEx) Convert SHACL shapes graph to ShEx schema](https://github.com/rudof-project/rudof/wiki/(SHACL-%E2%86%92-ShEx)-Convert-a-simple-SHACL-shapes-graph-to-ShEx)
 - [(ShEx → SVG/PNG/...) Convert a ShEx schema to an UML-like visualization in SVG, PNG, ...](https://github.com/rudof-project/rudof/wiki/(ShEx-%E2%86%92-SVG,-PNG,...)-Convert-a-simple-ShEx-schema-to-a-UML-like-visualization-in-SVG,-PNG,-...)
