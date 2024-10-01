@@ -5,14 +5,14 @@
 Read a ShEx schema in compact syntax and show its JSON representation:
 
 ```
-rudof schema -s examples/user.shex
+rudof shex -s examples/user.shex
 ```
 
 ## General command help
 
 ```sh
-$ rudof schema --help
-Usage: sx schema [OPTIONS] --schema <Schema file name>
+$ rudof shex--help
+Usage: rudof shex [OPTIONS] --schema <Schema file name>
 Options:
   -s, --schema <Schema file name>
   -f, --schema-format <Schema format>
