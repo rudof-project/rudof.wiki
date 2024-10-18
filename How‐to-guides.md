@@ -41,3 +41,4 @@
 - [Running benchmarks and profiling](https://github.com/rudof-project/rudof/wiki/Run-the-benchmarks)
 - [Publish new versions](https://github.com/rudof-project/rudof/wiki/Publishing-new-versions)
 - [Show logs](https://github.com/rudof-project/rudof/wiki/Show-logs)
+- [Add custom languages to mdbook](https://github.com/rudof-project/rudof/wiki/Syntax-highlighting-Turtle,-ShEx,-SPARQL,-etc-in-docs)
