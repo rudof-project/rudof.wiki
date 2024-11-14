@@ -7,7 +7,6 @@ pip install pyrudof
 
 ### Loading data
 ```python3
-from rudof import Rudof, RudofConfig
 from pyrudof import Rudof, RudofConfig
 rudof = Rudof(RudofConfig())
 with open('path/to/data.file') as fd_data:
