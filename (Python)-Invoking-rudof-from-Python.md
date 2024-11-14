@@ -1,4 +1,9 @@
+
+If you prefer, you can run this example Google colab: https://tinyurl.com/rudof-demo
+
 ## Installation instructions
+
+
 ```sh
 pip install pyrudof
 ```
