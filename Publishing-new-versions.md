@@ -1,3 +1,11 @@
+## Requisites
+
+- According to [this answer](https://stackoverflow.com/questions/65553557/why-rust-is-failing-to-build-command-for-openssl-sys-v0-9-60-even-after-local-in), it seems to require to have [libssl-dev library](https://packages.debian.org/es/sid/libssl-dev) installed. You can install it in Linux using:
+
+```sh
+sudo apt install libssl-dev
+```
+
 ## Automatic way
 
 - First time: install [cargo workspaces](https://crates.io/crates/cargo-workspaces) so you can use `cargo ws` command.
