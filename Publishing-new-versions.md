@@ -11,7 +11,7 @@ sudo apt install libssl-dev
 - First time: install [cargo workspaces](https://crates.io/crates/cargo-workspaces) so you can use `cargo ws` command.
 - Each time:
   - Run `cargo ws version` to change to a new version. It will update the `Cargo.toml` file in each workspace and push the tag to github. [See this help](https://crates.io/crates/cargo-workspaces#version) for more information.
-  - Run `cargo publish --publish-as-is` to publish the changed workspaces in crates.io. [See this help](https://crates.io/crates/cargo-workspaces#publish). I think I could skip the previous command and try to do all of this in one step...but when it fails, it is difficult to keep track of what failed and I had to publish manually.
+  - Run `cargo ws publish --publish-as-is` to publish the changed workspaces in crates.io. [See this help](https://crates.io/crates/cargo-workspaces#publish). I think I could skip the previous command and try to do all of this in one step...but when it fails, it is difficult to keep track of what failed and I had to publish manually.
 
 ## Manual way
 
