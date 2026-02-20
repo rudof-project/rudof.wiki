@@ -6,6 +6,8 @@
 sudo apt install libssl-dev
 ```
 
+NOTE (2026-02-20): Review/check if this is still necessary...
+
 ## Automatic way
 
 - First time: install [cargo workspaces](https://crates.io/crates/cargo-workspaces) so you can use `cargo ws` command.
@@ -60,3 +62,6 @@ cargo ws version
 But it requires to have [cargo-workspaces](https://crates.io/crates/cargo-workspaces) installed which is currently failing in my WSL.
 
 All this depends on [issue 1169](https://github.com/rust-lang/cargo/issues/1169) from Cargo project
+
+
+Once the crates have been published, we publish manually the release from the tag in the github web interface.
