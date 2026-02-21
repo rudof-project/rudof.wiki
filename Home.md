@@ -15,3 +15,4 @@ Welcome to the shex-rs wiki!
 - [ADR 03 - 2024-07-28](https://github.com/rudof-project/rudof/wiki/%5BADR-03%5D-HTML-generation-approach): HTML generation approach
 - [ADR 04 - 2024-08-09](https://github.com/rudof-project/rudof/wiki/%5BADR-04%5D-Scope-of-the-project): Scope of the project
 - [ADR 05 - 2024-10-21](https://github.com/rudof-project/rudof/wiki/%5BADR-05%5D-Public-API-for-rudof): Public API for rudof
+- [ADR 06 - 2026-02-21](https://github.com/rudof-project/rudof/wiki/%5BADR-06%5D-Convention-to-choose-names-for-rudof-crates): Naming convention for rudof crates
