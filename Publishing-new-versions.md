@@ -1,3 +1,30 @@
+Releasing a new version currently involves the following:
+- Publishing a new version of `pyrudof` on PyPI
+- Publishing a new version of `rudof` and its related crates on crates.io
+- Creating a GitHub release, including CLI binaries for multiple platforms
+- A `rudof` Docker image on both Docker Hub and ghcr.io
+
+## How to Trigger a Release
+To start a new relase, follow these steps:
+
+1. Update the changelog. Manually update the `CHANGELOG.md` file with all relevant changes for the new version.
+2. Run the release workflow. Go to the _Actions_ tab in GitHub and open the _Release_ workflow
+3. Select the version bump. Use the _Run workflow_ (manual dispatch) option to choose the type of release you want to create, as shown below
+
+<img width="348" height="326" alt="image" src="https://github.com/user-attachments/assets/19e546e6-c9d4-41d3-914e-11a92fa792eb" />
+
+The available options are:
+- Patch release, which bumps x.x.X
+- Minor release, which bumps x.X.x
+- Major release, which bumps X.x.x
+
+> [!NOTE]
+> To ensure that the release workflow can trigger the artifacts and publishing workflows, a `RELEASE_TOKEN` secret must be configured at the repository level.
+>
+> Due to organization policies, tokens can have a maximum lifetime of 365 days. It is therefore recommended to rotate this token by March 2027.
+<!-- NOTE - we 
+
+<!--
 ## Requisites
 
 - According to [this answer](https://stackoverflow.com/questions/65553557/why-rust-is-failing-to-build-command-for-openssl-sys-v0-9-60-even-after-local-in), it seems to require to have [libssl-dev library](https://packages.debian.org/es/sid/libssl-dev) installed. You can install it in Linux using:
@@ -14,6 +41,7 @@ NOTE (2026-02-20): Review/check if this is still necessary...
 - Each time:
   - Run `cargo ws version` to change to a new version. It will update the `Cargo.toml` file in each workspace and push the tag to github. [See this help](https://crates.io/crates/cargo-workspaces#version) for more information.
   - Run `cargo ws publish --publish-as-is` to publish the changed workspaces in crates.io. [See this help](https://crates.io/crates/cargo-workspaces#publish). I think I could skip the previous command and try to do all of this in one step...but when it fails, it is difficult to keep track of what failed and I had to publish manually.
+
 
 ## Manual way
 
@@ -65,3 +93,4 @@ All this depends on [issue 1169](https://github.com/rust-lang/cargo/issues/1169)
 
 
 Once the crates have been published, we publish manually the release from the tag in the github web interface.
+-->
