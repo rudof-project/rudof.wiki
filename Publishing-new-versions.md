@@ -1,3 +1,6 @@
+>[!CAUTION]
+> Run only on `master` branch. If the workflow is run on **another branch**, it may break the CI, and the published artifcats may introduce regressions if the branch is not synced with `master`.
+
 Releasing a new version currently involves the following:
 - Publishing a new version of `pyrudof` on PyPI
 - Publishing a new version of `rudof` and its related crates on crates.io
