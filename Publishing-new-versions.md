@@ -21,11 +21,6 @@ The available options are:
 - Minor release, which bumps x.X.x
 - Major release, which bumps X.x.x
 
-> [!NOTE]
-> To ensure that the release workflow can trigger the artifacts and publishing workflows, a `RELEASE_TOKEN` secret must be configured at the repository level.
->
-> Due to organization policies, tokens can have a maximum lifetime of 365 days. It is therefore recommended to rotate this token by March 2027.
-
 <!--
 ## Requisites
 
